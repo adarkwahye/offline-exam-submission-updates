@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2.4.1",
-  "buildNumber": 16,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-2.4.1.exe",
-  "sha256": "6f1aac2582e63bd20ed637a440fecac158ef41de2561bc1dd97dcac130e8685c",
-  "sizeBytes": 12513164,
-  "publishedAt": "2026-07-29T04:27:49.1216913Z",
-  "releaseNotes": "Automatic Windows update 2.4.1"
+  "version": "2.4.2",
+  "buildNumber": 17,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-2.4.2.exe",
+  "sha256": "2f66ecb2304b87b1105d505174b7fe002cad9b26842a17cdaecc2cf7eddc4732",
+  "sizeBytes": 12517400,
+  "publishedAt": "2026-07-29T04:43:49.7705125Z",
+  "releaseNotes": "Automatic Windows update 2.4.2"
 }
