@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "2.4.2",
-  "buildNumber": 17,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-2.4.2.exe",
-  "sha256": "2f66ecb2304b87b1105d505174b7fe002cad9b26842a17cdaecc2cf7eddc4732",
-  "sizeBytes": 12517400,
-  "publishedAt": "2026-07-29T04:43:49.7705125Z",
-  "releaseNotes": "Automatic Windows update 2.4.2"
+  "version": "2.5.0",
+  "buildNumber": 18,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-2.5.0.exe",
+  "sha256": "70f127df9489d27572aaaf516055413b3de3baf11d7a211fcab304b4a7e00ef7",
+  "sizeBytes": 13613018,
+  "publishedAt": "2026-07-29T05:08:20.8330825Z",
+  "releaseNotes": "VeriSubmit automatic Windows update 2.5.0"
 }
