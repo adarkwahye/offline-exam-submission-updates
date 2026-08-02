@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.6.0",
-  "buildNumber": 31,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.6.0.exe",
-  "sha256": "e47f19124f995bd7921c0007fb46680a2f43da4172369a0858a58b11eab06d1c",
-  "sizeBytes": 17732341,
-  "publishedAt": "2026-08-02T08:59:21.5197027Z",
-  "releaseNotes": "Dashboard-controlled Cloud Fallback now mirrors the lecturer server over the Internet: active exams and private roster validation are published automatically, verified cloud receipts flow into normal per-exam Submissions, and student uploads start immediately with background retry when connectivity is interrupted."
+  "version": "3.6.1",
+  "buildNumber": 32,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.6.1.exe",
+  "sha256": "ce13d11a102f3a34bab430bec9213546ba4cb858312d2dbe4a26af16be67d92a",
+  "sizeBytes": 17736009,
+  "publishedAt": "2026-08-02T09:59:54.9828530Z",
+  "releaseNotes": "Cloud Fallback now displays one persistent lecturer connection code on the dashboard, lets students use it to discover active cloud examinations, and safely clears acknowledged or orphaned receipts instead of retrying them forever."
 }
