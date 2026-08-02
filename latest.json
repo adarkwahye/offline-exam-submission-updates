@@ -6,5 +6,5 @@
   "sha256": "d982e0dc7d328aa47b459ff9d09daa55e70d6f8263927ca14443c2fbdb5860bc",
   "sizeBytes": 17904715,
   "publishedAt": "2026-08-02T13:00:42.9954601Z",
-  "releaseNotes": "Developer attribution is now displayed in the lecturer sidebar and student footer, with the supplied LinkedIn logo and a clickable link to ADARKWAH ELVIS YIADOM's LinkedIn profile."
+  "releaseNotes": "The student workspace now has a properly arranged partner footer, Local Network and Cloud Fallback route tabs, side-by-side connection controls on wide displays, on-demand connection help, and reduced scrolling."
 }
