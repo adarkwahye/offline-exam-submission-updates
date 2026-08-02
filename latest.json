@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.6.2",
-  "buildNumber": 33,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.6.2.exe",
-  "sha256": "e01cc85f21df23dbea6f044b9ba097e553ec1b6c48a04cdc528eeec4b1651bdc",
-  "sizeBytes": 17739430,
-  "publishedAt": "2026-08-02T10:52:19.8448735Z",
-  "releaseNotes": "Cloud Fallback now lets students connect before an exam starts, publishes verified examination PDFs for cloud students, and imports cloud submissions reliably with retry backoff instead of triggering download rate limits."
+  "version": "3.7.0",
+  "buildNumber": 34,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.7.0.exe",
+  "sha256": "ab91db611d742fa0030cc84ef86738e9054ba12b1c3d18a45bafc50dac5382f4",
+  "sizeBytes": 17738991,
+  "publishedAt": "2026-08-02T11:22:36.8979750Z",
+  "releaseNotes": "A complete professional visual refresh brings a warm ivory workspace, dark plum navigation, coral-to-amber gradients, refined cards, forms, tables, dialogs, status treatments, and consistent lecturer and student experiences throughout VeriSubmit."
 }
