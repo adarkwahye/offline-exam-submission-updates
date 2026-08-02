@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.8.0",
-  "buildNumber": 36,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.0.exe",
-  "sha256": "d982e0dc7d328aa47b459ff9d09daa55e70d6f8263927ca14443c2fbdb5860bc",
-  "sizeBytes": 17904715,
-  "publishedAt": "2026-08-02T13:00:42.9954601Z",
-  "releaseNotes": "The student workspace now has a properly arranged partner footer, Local Network and Cloud Fallback route tabs, side-by-side connection controls on wide displays, on-demand connection help, and reduced scrolling."
+  "version": "3.8.1",
+  "buildNumber": 37,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.1.exe",
+  "sha256": "85c435372de7e6a57b7da48b287a9ad62d3bcabd29a0674bd8c77c5528210e9a",
+  "sizeBytes": 17906802,
+  "publishedAt": "2026-08-02T14:31:49.9389993Z",
+  "releaseNotes": "Adds verified official partners to the lecturer sidebar, removes the Lecturer Mode card, provides focused no-page-scroll LAN and Cloud student workspaces, and fixes temporary Cloud Fallback examination authorization and submission retry failures."
 }
