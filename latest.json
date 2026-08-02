@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.6.1",
-  "buildNumber": 32,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.6.1.exe",
-  "sha256": "ce13d11a102f3a34bab430bec9213546ba4cb858312d2dbe4a26af16be67d92a",
-  "sizeBytes": 17736009,
-  "publishedAt": "2026-08-02T09:59:54.9828530Z",
-  "releaseNotes": "Cloud Fallback now displays one persistent lecturer connection code on the dashboard, lets students use it to discover active cloud examinations, and safely clears acknowledged or orphaned receipts instead of retrying them forever."
+  "version": "3.6.2",
+  "buildNumber": 33,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.6.2.exe",
+  "sha256": "e01cc85f21df23dbea6f044b9ba097e553ec1b6c48a04cdc528eeec4b1651bdc",
+  "sizeBytes": 17739430,
+  "publishedAt": "2026-08-02T10:52:19.8448735Z",
+  "releaseNotes": "Cloud Fallback now lets students connect before an exam starts, publishes verified examination PDFs for cloud students, and imports cloud submissions reliably with retry backoff instead of triggering download rate limits."
 }
