@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.5.0",
-  "buildNumber": 30,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.5.0.exe",
-  "sha256": "24c19eb8748526245dad0582f1dbc59493b757974b878b11aeaa5b2060a32a2f",
-  "sizeBytes": 17732195,
-  "publishedAt": "2026-08-02T06:00:18.0036032Z",
-  "releaseNotes": "Cloud-first examination joining now lets students who cannot reach the lecturer IP enter a fallback code and PIN, securely download the published examination, work against cloud server time, and submit a verified protected package directly through the cloud."
+  "version": "3.6.0",
+  "buildNumber": 31,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.6.0.exe",
+  "sha256": "e47f19124f995bd7921c0007fb46680a2f43da4172369a0858a58b11eab06d1c",
+  "sizeBytes": 17732341,
+  "publishedAt": "2026-08-02T08:59:21.5197027Z",
+  "releaseNotes": "Dashboard-controlled Cloud Fallback now mirrors the lecturer server over the Internet: active exams and private roster validation are published automatically, verified cloud receipts flow into normal per-exam Submissions, and student uploads start immediately with background retry when connectivity is interrupted."
 }
