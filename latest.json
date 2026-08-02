@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.7.1",
-  "buildNumber": 35,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.7.1.exe",
-  "sha256": "3c031e28860a5de3238288dedf2fd9c8be181e37ca4b0ffb1aacfdb31cbc102b",
-  "sizeBytes": 17758482,
-  "publishedAt": "2026-08-02T11:58:15.7886619Z",
+  "version": "3.8.0",
+  "buildNumber": 36,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.0.exe",
+  "sha256": "d982e0dc7d328aa47b459ff9d09daa55e70d6f8263927ca14443c2fbdb5860bc",
+  "sizeBytes": 17904715,
+  "publishedAt": "2026-08-02T13:00:42.9954601Z",
   "releaseNotes": "Developer attribution is now displayed in the lecturer sidebar and student footer, with the supplied LinkedIn logo and a clickable link to ADARKWAH ELVIS YIADOM's LinkedIn profile."
 }
