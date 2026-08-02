@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.2.0",
-  "buildNumber": 25,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.2.0.exe",
-  "sha256": "807daa00acce90120a72f6552e246e1da8005b8066a01b6af20747eb48356696",
-  "sizeBytes": 13790307,
-  "publishedAt": "2026-07-29T19:07:47.2674555Z",
-  "releaseNotes": "VeriSubmit automatic Windows update 3.2.0"
+  "version": "3.4.0",
+  "buildNumber": 29,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.4.0.exe",
+  "sha256": "4eb3467300d46692b89dbff980371bf73d60996eea795fadfea2bc2126a9100e",
+  "sizeBytes": 17723633,
+  "publishedAt": "2026-08-02T05:05:08.4557702Z",
+  "releaseNotes": "Cloud fallback and background synchronization, durable offline submission recovery, lecturer cloud review, safer Windows startup handling, permanent course and exam-session deletion, and separate Live Submissions views for each examination."
 }
