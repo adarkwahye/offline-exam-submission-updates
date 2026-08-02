@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.7.0",
-  "buildNumber": 34,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.7.0.exe",
-  "sha256": "ab91db611d742fa0030cc84ef86738e9054ba12b1c3d18a45bafc50dac5382f4",
-  "sizeBytes": 17738991,
-  "publishedAt": "2026-08-02T11:22:36.8979750Z",
-  "releaseNotes": "A complete professional visual refresh brings a warm ivory workspace, dark plum navigation, coral-to-amber gradients, refined cards, forms, tables, dialogs, status treatments, and consistent lecturer and student experiences throughout VeriSubmit."
+  "version": "3.7.1",
+  "buildNumber": 35,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.7.1.exe",
+  "sha256": "3c031e28860a5de3238288dedf2fd9c8be181e37ca4b0ffb1aacfdb31cbc102b",
+  "sizeBytes": 17758482,
+  "publishedAt": "2026-08-02T11:58:15.7886619Z",
+  "releaseNotes": "Developer attribution is now displayed in the lecturer sidebar and student footer, with the supplied LinkedIn logo and a clickable link to ADARKWAH ELVIS YIADOM's LinkedIn profile."
 }
