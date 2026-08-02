@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.4.0",
-  "buildNumber": 29,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.4.0.exe",
-  "sha256": "4eb3467300d46692b89dbff980371bf73d60996eea795fadfea2bc2126a9100e",
-  "sizeBytes": 17723633,
-  "publishedAt": "2026-08-02T05:05:08.4557702Z",
-  "releaseNotes": "Cloud fallback and background synchronization, durable offline submission recovery, lecturer cloud review, safer Windows startup handling, permanent course and exam-session deletion, and separate Live Submissions views for each examination."
+  "version": "3.5.0",
+  "buildNumber": 30,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.5.0.exe",
+  "sha256": "24c19eb8748526245dad0582f1dbc59493b757974b878b11aeaa5b2060a32a2f",
+  "sizeBytes": 17732195,
+  "publishedAt": "2026-08-02T06:00:18.0036032Z",
+  "releaseNotes": "Cloud-first examination joining now lets students who cannot reach the lecturer IP enter a fallback code and PIN, securely download the published examination, work against cloud server time, and submit a verified protected package directly through the cloud."
 }
