@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.8.1",
-  "buildNumber": 37,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.1.exe",
-  "sha256": "85c435372de7e6a57b7da48b287a9ad62d3bcabd29a0674bd8c77c5528210e9a",
-  "sizeBytes": 17906802,
-  "publishedAt": "2026-08-02T14:31:49.9389993Z",
-  "releaseNotes": "Adds verified official partners to the lecturer sidebar, removes the Lecturer Mode card, provides focused no-page-scroll LAN and Cloud student workspaces, and fixes temporary Cloud Fallback examination authorization and submission retry failures."
+  "version": "3.8.3",
+  "buildNumber": 39,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.3.exe",
+  "sha256": "6eb06005f5c7eead38b542b6a64b356015519ce12552e02af22a3b6fbaa96f00",
+  "sizeBytes": 17906936,
+  "publishedAt": "2026-08-08T20:12:51.9388688Z",
+  "releaseNotes": "Places each student's latest submitted files directly in their export folder while preserving earlier resubmissions separately, and keeps every paid lecturer's plan name and remaining days visible at the top of the workspace."
 }
