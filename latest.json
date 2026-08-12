@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.8.4",
-  "buildNumber": 40,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.4.exe",
-  "sha256": "d896af04e9ea47ffd972cd353a04485bca4c6075aa1aee7db961ebfa09bf9f70",
-  "sizeBytes": 17918186,
-  "publishedAt": "2026-08-12T00:33:34.0935880Z",
-  "releaseNotes": "Lets lecturers select some or all students and download their submissions directly from the Submission page, keeps students connected when returning Home while restarting at exam selection, and removes the developer and LinkedIn attribution from the student footer."
+  "version": "3.8.5",
+  "buildNumber": 41,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.5.exe",
+  "sha256": "cf70dcaf880cbf1f7a6ae0ed5aebcd179d206a918330b2507766f0619d5f187a",
+  "sizeBytes": 17919664,
+  "publishedAt": "2026-08-12T01:38:27.0039634Z",
+  "releaseNotes": "Pushes newly opened LAN examinations instantly to connected student dashboards, so students no longer need to press Check to see an examination the lecturer has opened."
 }
