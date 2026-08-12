@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.8.3",
-  "buildNumber": 39,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.3.exe",
-  "sha256": "6eb06005f5c7eead38b542b6a64b356015519ce12552e02af22a3b6fbaa96f00",
-  "sizeBytes": 17906936,
-  "publishedAt": "2026-08-08T20:12:51.9388688Z",
-  "releaseNotes": "Places each student's latest submitted files directly in their export folder while preserving earlier resubmissions separately, and keeps every paid lecturer's plan name and remaining days visible at the top of the workspace."
+  "version": "3.8.4",
+  "buildNumber": 40,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.4.exe",
+  "sha256": "d896af04e9ea47ffd972cd353a04485bca4c6075aa1aee7db961ebfa09bf9f70",
+  "sizeBytes": 17918186,
+  "publishedAt": "2026-08-12T00:33:34.0935880Z",
+  "releaseNotes": "Lets lecturers select some or all students and download their submissions directly from the Submission page, keeps students connected when returning Home while restarting at exam selection, and removes the developer and LinkedIn attribution from the student footer."
 }
