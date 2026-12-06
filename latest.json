@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.8.5",
-  "buildNumber": 41,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.8.5.exe",
-  "sha256": "cf70dcaf880cbf1f7a6ae0ed5aebcd179d206a918330b2507766f0619d5f187a",
-  "sizeBytes": 17919664,
-  "publishedAt": "2026-08-12T01:38:27.0039634Z",
-  "releaseNotes": "Pushes newly opened LAN examinations instantly to connected student dashboards, so students no longer need to press Check to see an examination the lecturer has opened."
+  "version": "3.15.11",
+  "buildNumber": 63,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.15.11.exe",
+  "sha256": "8909f85cee9d9f65f600d26bcfe44024b7937ba97b9a9f0032bd293b169d4deb",
+  "sizeBytes": 17882399,
+  "publishedAt": "2026-12-06T22:43:51.5113580Z",
+  "releaseNotes": "Students can now enter their name and index number, then open the lecturer's live PDF or PowerPoint presentation in a full-screen synchronized viewer with manual page selection."
 }
