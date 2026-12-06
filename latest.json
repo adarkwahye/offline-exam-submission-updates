@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "3.15.11",
-  "buildNumber": 63,
-  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.15.11.exe",
-  "sha256": "8909f85cee9d9f65f600d26bcfe44024b7937ba97b9a9f0032bd293b169d4deb",
-  "sizeBytes": 17882399,
-  "publishedAt": "2026-12-06T22:43:51.5113580Z",
-  "releaseNotes": "Students can now enter their name and index number, then open the lecturer's live PDF or PowerPoint presentation in a full-screen synchronized viewer with manual page selection."
+  "version": "3.15.12",
+  "buildNumber": 64,
+  "installerUrl": "https://adarkwahye.github.io/offline-exam-submission-updates/OfflineExamSubmission-Setup-3.15.12.exe",
+  "sha256": "5a702301cc2f800b9a947fc9007eed46ec872507b8801e1e587baea9cf57230d",
+  "sizeBytes": 17878013,
+  "publishedAt": "2026-12-06T23:10:13.8556029Z",
+  "releaseNotes": "The local student classroom now uses the VeriSubmit logo and a responsive mobile layout, with improved touch controls and page-fit lecture slides."
 }
